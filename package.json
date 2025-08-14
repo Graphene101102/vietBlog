@@ -1,0 +1,44 @@
+{
+  "name": "blog",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "blog"
+  ],
+  "homepage": "https://github.com/Graphene101102/blog#readme",
+  "bugs": {
+    "url": "https://github.com/Graphene101102/blog/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Graphene101102/blog.git"
+  },
+  "license": "ISC",
+  "author": "viet",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "nodemon src/index.js",
+    "watch": "sass -w src/resources/scss:src/public/css",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@icon/open-iconic": "^1.1.1-alpha.3",
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "express-handlebars": "^7.1.2",
+    "express-session": "^1.18.2",
+    "method-override": "^3.0.0",
+    "mongoose": "^8.16.0",
+    "mongoose-delete": "^1.0.2",
+    "mongoose-sequence": "^6.0.1",
+    "multer": "^2.0.2",
+    "slugify": "^1.6.6"
+  },
+  "devDependencies": {
+    "morgan": "^1.10.0",
+    "nodemon": "^3.1.10",
+    "sass": "^1.89.2"
+  }
+}

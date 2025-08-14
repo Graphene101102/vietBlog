@@ -1,0 +1,25 @@
+<div class="mt-4">
+    <div class="row">
+        {{#each courses}}
+            <div class="col-sm-6 col-md-4">
+                <div class="card card-course-item">
+                    <a href="/courses/{{this.slug}}">
+                        <img src="{{this.image}}" class="card-img-top" alt="...">
+                    </a>
+                    <div class="card-body">
+                        <div class="user-info-section">
+                            <a href="/auth/profile/{{this.createdBy._id}}">
+                                <img src="{{#if this.createdBy.avatar}}{{this.createdBy.avatar}}{{else}}/img/logo.png{{/if}}" alt="avatar" class="avatar-image">
+                                <span class="user-name">{{#if this.createdBy.firstName}}{{this.createdBy.firstName}} {{/if}}{{this.createdBy.lastName}}</span>
+                            </a>
+                        </div>
+                        <a href="/courses/{{this.slug}}">
+                            <h5 class="card-title">{{this.name}}</h5>
+                        </a>
+                        <p class="card-text">{{this.description}}</p>
+                    </div>
+                </div>
+            </div>
+        {{/each}}
+    </div>
+</div>
